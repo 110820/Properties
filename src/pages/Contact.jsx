@@ -92,7 +92,7 @@ const Contact = () => {
                   value={formData.email}
                   onChange={handleInputChange}
                   required
-                  className="w-full px-5 py-3 border rounded-xl focus:ring-2 focus:ring-blue-500 outline-none"
+                  className="w-full px-5 py-3 border rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" 
                 />
 
                 <input
